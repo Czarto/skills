@@ -19,10 +19,6 @@ Report the full photo count, excluding videos. Use a photo-specific total or cou
 
 In the same reply, ask the following question unless the user already answered it.
 
-> Have you already curated these photos, or would you like help narrowing down the selection?
-
-Wait for their answer. If they want help narrowing the selection and haven’t already given a target, ask:
-
 > How many photos would you like to include in the book? I’d suggest 200 as a starting point.
 
 Use their target, or 200 if they leave the choice to you. Skip this question for an already curated selection.
@@ -33,14 +29,12 @@ For both paths, use the curated photo count or the agreed selection target. Divi
 
 Use their choice as the page budget for Triage and Design, or the suggestion if they leave it to you. If they request more than 140 pages, explain the maximum and offer 140.
 
-Then ask about remaining preferences such as must-have photos, exclusions, cover and style. Offer the defaults below for anything the user leaves open.
-
 ## 2. Triage — Select photographs and propose exclusions
 
 - Respect existing chronological order. For unsorted material, use capture time and flag ambiguous dates.
 - Assign stable three-digit source numbers before cutting. Map each to the original filename, date and a stable photo identifier when available. Disambiguate repeats visually. Keep these numbers fixed through revisions.
 
-If the user already curated the photos, carry their selection into Design. If the photos cannot fit within the agreed page budget, flag the conflict and ask how to proceed. If they want help narrowing the selection, use the following criteria.
+Use the following criteria to select the strongest photos and propose exclusions. Keep the user informed of counts, stable photo numbers and reasons for cuts. Highlight close calls and carry the user's decisions into the proof.
 
 - Aim for the number of distinct photos agreed on during Intake. Keep the story and agreed page budget ahead of the photo target.
 - Compare actual images together by event. For duplicates and near-identical poses keep the best expression, focus, light, composition and print crop. Prefer emotional value and irreplaceable moments over small technical advantages. Preserve meaningful everyday details, food, family, friends and pets.
