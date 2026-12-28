@@ -5,7 +5,7 @@ description: Use to plan and build personal photo books, including triaging Goog
 
 # Family Photobook
 
-Follow the user's latest decisions. Start at the requested stage. When resuming, inspect the latest approved proof and live draft first. Preserve manual changes and restrict a targeted edit to the requested layouts. Never carry image IDs, exclusions or page numbers from one year into another.
+Follow the user's latest decisions. Start at the requested stage. When resuming, inspect the latest approved proof and live draft first. Preserve manual changes and restrict a targeted edit to the requested layouts. Never carry image IDs, exclusions or page numbers from one book into another.
 
 ## 1. Intake — Collect the album and preferences
 
@@ -13,23 +13,17 @@ For a new book, ask this question alone and wait for the answer before asking ab
 
 > What’s the URL of your shared Google Photos album?
 
-Skip that question if the user already provided the link or chose uploaded originals. For uploaded originals, verify the files directly. For a shared album, open the link and verify that the photos are visible. If album access fails, explain the problem and ask for a working shared link before continuing.
+Skip that question if the user already provided the link. Open the link and verify that the photos are visible. If album access fails, explain the problem and ask for a working shared link before continuing.
 
 Report the full photo count, excluding videos. Use a photo-specific total or count the entire album, including items loaded on scroll. If you can only verify a partial count or a mixed item total, label it clearly and explain the limitation.
 
-In the same reply, ask the following question unless the user already answered it.
+If the album has more than 200 photos, triage down to a curated selection of 200 or fewer. Target page count for the book is total number of photos divided by 1.5, rounded up, with a maximum of 140 pages.
 
-> How many photos would you like to include in the book? I’d suggest 200 as a starting point.
+## 2. Analyze — Inspect the album and identify dates and locations
 
-Use their target, or 200 if they leave the choice to you. Skip this question for an already curated selection.
+- Review location data of all photos and Identify clusters of photos by event, trip, or theme. Display the clusters in chronological order. Ask the user if any of these clusters should be focused on or omitted from the book.
 
-For both paths, use the curated photo count or the agreed selection target. Divide that number by 1.5, round up to an even number for facing pages and cap the suggestion at 140 interior pages. Unless the user already specified a page count, ask with the calculated values:
-
-> How many pages would you like in the book? For [photo count] photos, I’d suggest [page count] interior pages.
-
-Use their choice as the page budget for Triage and Design, or the suggestion if they leave it to you. If they request more than 140 pages, explain the maximum and offer 140.
-
-## 2. Triage — Select photographs and propose exclusions
+## 3. Triage — Select photographs and propose exclusions
 
 - Respect existing chronological order. For unsorted material, use capture time and flag ambiguous dates.
 - Assign stable three-digit source numbers before cutting. Map each to the original filename, date and a stable photo identifier when available. Disambiguate repeats visually. Keep these numbers fixed through revisions.
@@ -37,27 +31,31 @@ Use their choice as the page budget for Triage and Design, or the suggestion if 
 Use the following criteria to select the strongest photos and propose exclusions. Keep the user informed of counts, stable photo numbers and reasons for cuts. Highlight close calls and carry the user's decisions into the proof.
 
 - Aim for the number of distinct photos agreed on during Intake. Keep the story and agreed page budget ahead of the photo target.
-- Compare actual images together by event. For duplicates and near-identical poses keep the best expression, focus, light, composition and print crop. Prefer emotional value and irreplaceable moments over small technical advantages. Preserve meaningful everyday details, food, family, friends and pets.
+- Compare actual images together by event. For duplicates and near-identical poses keep the best expression, focus, light, composition and print crop. Avoid photos with closed eyes.Prefer emotional value and irreplaceable moments over small technical advantages. Preserve meaningful everyday details, food, family, friends and pets.
 - Keep a short sequence when each frame adds movement, a reaction or a distinct step. A jump might merit balance, launch and splash. Three nearly identical smiles usually merit one frame.
 - Track required inclusions, exclusions, alternatives and weaker shots separately. Keep required weaker shots in collages. Combine other weaker photos first, cut redundant ones second, and give them a solo page only if it improves flow. Treat a cut as exclusion from the book. Preserve the source album and originals.
 
 Present the proposed selection and exclusions with counts, stable photo numbers and brief reasons for cuts. Highlight close calls and carry the user's decisions into the proof.
 
-## 3. Design — Generate and iterate on the interactive HTML proof
+## 4. Design — Generate and iterate on the interactive HTML proof
 
-Use Google Photos with Fujifilm, 9 × 9 inch square hardcover. Choose a clean white custom design. Give the strongest photographs generous space. Avoid decorative elements and added text unless requested. Prefer a full-bleed family cover with faces clear of the trim. An intentional cover repeat is fine.
+Use Google Photos with Fujifilm, 9 × 9 inch square hardcover. Choose a clean white custom design. Ideally each photo is laid out on a single page. Give the strongest photographs generous space. Avoid added text unless requested. Prefer a full-bleed family cover with faces clear of the trim, with a white bar at the bottom with the book title (default to the Year, eg: "2026"). An intentional cover repeat is fine.
 
+- Plan for a single photo per page, with a few exceptions for collages, sequences and grids. Avoid text unless requested.
+- Group photos by event, trip or theme. Keep the strongest photos on their own pages. Groups should begin on a left page and end on a right page.
 - Plan page 1 alone on the right, then even left and odd right pairs, ending with the last even page alone. Check every facing pair for a shared theme, location or event. Keep linked sequences together. Let major trips start on a fresh spread and end on the right when practical.
 - Correct mismatches by combining frames, removing a redundant shot, restoring a worthwhile shot or moving a standalone pet photo. Pet interludes can move freely in time. Keep event-specific pets in context. Recheck all affected spreads after pagination changes.
 - Default to a large square with a **thin white border** for every single-photo interior page. Aim for about 90% page width with equal margins. Use a single portrait or landscape rectangle only when the setting or important detail would be lost in a square. Reposition the crop to protect faces, hands, feet, action, landmarks and meaningful lettering.
+- If using portrait or landscape, consider stacking with another portrait or landscape on the same page.
 - For two portraits side by side or two landscapes stacked, choose the **thin white border** version spanning about 90% of the page along the paired axis. Preserve orientation, order and a narrow white gap.
-- For a busy event such as cottage water play, consider one eight-photo spread with matching 2 × 2 grids on both pages. Vary scale and action to convey the atmosphere. Follow with a quieter image when appropriate. Use three-photo sequences and grids selectively.
+- For a busy event such as cottage water play, consider two 2x2 grids on both pages.
+- For a sequence of three or four frames, consider a 3x1 or 4x1 grid on one page. Avoid a 2x2 grid for three frames. Avoid a 3x1 or 4x1 grid for two frames.
 
 Create a private, versioned HTML proof with a cover, facing pages, page numbers, stable photo numbers and a keep/cut index. Use actual low-resolution thumbnails when available and label missing images clearly. Let the user navigate spreads, inspect photos and mark proposed changes to the selection. Make those changes easy to share back by photo number.
 
 Record each page's layout, ordered source IDs and crop notes. Apply feedback to a new version, verify the changes in the rendered proof and summarize the differences. Use the latest approved proof for production.
 
-## 4. Production — Build and verify the Fujifilm book
+## 5. Production — Build and verify the Fujifilm book
 
 Check current provider constraints against the approved design before building.
 
