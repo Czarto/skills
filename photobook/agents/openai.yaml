@@ -1,7 +1,7 @@
 interface:
   display_name: Family Photobook
   short_description: Curate and lay out a yearly family photo book
-  default_prompt: Use $family-photobook to curate my annual Google Photos album and
+  default_prompt: Use $photobook to curate my annual Google Photos album and
     plan a 9 × 9 inch hardcover book with thin white borders.
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
