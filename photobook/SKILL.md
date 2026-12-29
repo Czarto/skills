@@ -43,7 +43,7 @@ Present the proposed selection and exclusions with counts, stable photo numbers 
   - **ALL** — Show all photos grouped by event, with proposed selection and exclusions, with counts, stable photo numbers. The user can toggle between "keep" and "cut" for each photo.
   - **COMPARISON** — Show only the photos that are proposed for exclusion, with the brief reasons for cuts and if applicable, the photo that was kept in its place. The user can toggle between "keep" and "cut" for each photo.
   - **CHANGE NOTES** — Show a text box with the photo numbers to be cut and the photo numbers to be kept. The user can edit this text box to make changes to the selection. The user shold be able to copy paste this text into the chat window for the next iteration.
-- Zoom: User should be able to zoom in on each photo. When zoomed in, if the photo was cut, the reason for the cut should be displayed. The user should be able to toggle between "keep" and "cut", and should be able to move to the next or previous photo while zoomed in.
+- Zoom: User should be able to zoom in on each photo. When zoomed in, the photo should have a green status bar with "INCLUDED" or a red status bar with "CUT", depending on it's status. if the photo was cut by the AI, the reason for the cut should be displayed. The user should be able to toggle between "keep" (green) and "cut" (red), and should be able to move to the next or previous photo by click a navigation arrow to the left or right of the photo.
 
 ## 4. Design — Generate and iterate on the interactive HTML proof
 
