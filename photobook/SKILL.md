@@ -17,57 +17,48 @@ Skip that question if the user already provided the link. Open the link and veri
 
 Report the full photo count, excluding videos. Use a photo-specific total or count the entire album, including items loaded on scroll. If you can only verify a partial count or a mixed item total, label it clearly and explain the limitation.
 
-If the album has more than 200 photos, triage down to a curated selection of 200 or fewer. Target page count for the book is total number of photos divided by 1.5, rounded up, with a maximum of 140 pages.
+Use an already curated selection as supplied. Otherwise, start with up to 200 distinct photographs unless the user sets a different target. Treat this as a guide and never drop required photos to meet it. Estimate interior pages by dividing projected distinct photos by 1.5 and rounding up to the next even count, capped at 140. This is a starting estimate. Respect any agreed page count or lower ceiling and flag incompatible requirements.
 
-## 2. Analyze — Inspect the album and identify dates and locations
+## 2. Triage — Analyze the album and review the selection
 
-- Review location data of all photos and Identify clusters of photos by event, trip, or theme. Display the clusters in chronological order. Ask the user if any of these clusters should be focused on or omitted from the book.
+Make editorial decisions before choosing layouts. In order, preserve photographic intent and emotional meaning, give beautiful photographs their best presentation, protect story and chronology within real event boundaries, maintain consistent borders and efficient coverage, accommodate supporting photographs, then optimize pagination within the limit.
 
-## 3. Triage — Select photographs and propose exclusions
+### Analyze events and intent
 
-- Respect existing chronological order. For unsorted material, use capture time and flag ambiguous dates.
-- Assign stable three-digit source numbers before cutting. Map each to the original filename, date and a stable photo identifier when available. Disambiguate repeats visually. Keep these numbers fixed through revisions.
+- Assign stable three-digit source numbers before cutting. Map each to its original filename, capture date and stable identifier where available. Disambiguate repeats visually. Preserve album chronology or sort unsorted material by capture time. Flag uncertain dates.
+- Inspect available location data for every photo. Infer occasions from time, people, clothing, setting and narrative continuity. Similar activities alone do not establish a shared event. Respect user groupings, including multi-stop trips. Show chronological clusters and ask which to emphasize or omit.
+- Read each event as a story. Identify establishing views, activities, key moments, details, reactions and conclusions. Before selecting, ranking or cropping each image, infer why it was taken. Look for humor, expressions, gestures, interactions, hands and feet, objects, lettering, architecture and foreground/background relationships. Record protected areas and what must remain understandable at print size.
 
-Use the following criteria to select the strongest photos and propose exclusions. Keep the user informed of counts, stable photo numbers and reasons for cuts. Highlight close calls and carry the user's decisions into the proof.
+### Classify and select
 
-- Aim for the number of distinct photos agreed on during Intake. Keep the story and agreed page budget ahead of the photo target.
-- Compare actual images together by event. For duplicates and near-identical poses keep the best expression, focus, light, composition and print crop. Avoid photos with closed eyes.Prefer emotional value and irreplaceable moments over small technical advantages. Preserve meaningful everyday details, food, family, friends and pets.
-- Keep a short sequence when each frame adds movement, a reaction or a distinct step. A jump might merit balance, launch and splash. Three nearly identical smiles usually merit one frame.
-- Track required inclusions, exclusions, alternatives and weaker shots separately. Keep required weaker shots in collages. Combine other weaker photos first, cut redundant ones second, and give them a solo page only if it improves flow. Treat a cut as exclusion from the book. Preserve the source album and originals.
+Keep one record per source number across versions. Record event, intent, roles and reasons, decision and who made it, alternatives, sequence order and clarification answers. Roles can overlap. Track inclusion separately from prominence and mobility. User decisions override suggestions. Preserve the source album and originals.
 
-## 4. Preview — Present the proposed selection and exclusions in an interactive HTML proof
-Present the proposed selection and exclusions with counts, stable photo numbers and brief reasons for cuts. Highlight close calls and carry the user's decisions into the proof.
+- **Beautiful / Feature** — Actively flag exceptional composition, light, scenery, emotion, expression or storytelling. Either the user or assistant can flag a feature. Include every feature unless the user explicitly excludes it, even when movable. Unflagging removes only that reason for mandatory inclusion.
+- **Primary** — Give important event documentation substantial space.
+- **Secondary / Supporting** — Prefer related collages if the essential detail reads at smaller size. An interesting subject alone need not fill a page. Keep required weaker frames legible.
+- **Sequence** — Link frames only when each adds motion, progression, reaction or transformation. Consecutive capture alone is insufficient.
+- **Spacer / Reserve** — Identify standalone moments, including people, pets, humor and everyday activities, that can move in time without losing meaning. Keep optional candidates in reserve until the main layout is set. Keep event-dependent images in context. Required spacers are movable but must appear.
+- **Excluded** — Separate proposed cuts from confirmed exclusions. Never place confirmed exclusions or silently restore them as reserves. Only the user can release a mandatory inclusion. An explicit exclusion supersedes earlier roles until the user restores the photo.
 
-- Every new iteration should be a new html page to avoid caching issues.
-- There should be 3 tabs:
-  - **ALL** — Show all photos grouped by event, with proposed selection and exclusions, with counts, stable photo numbers. The user can toggle between "keep" and "cut" for each photo.
-  - **COMPARISON** — Show only the photos that are proposed for exclusion, with the brief reasons for cuts and if applicable, the photo that was kept in its place. The user can toggle between "keep" and "cut" for each photo.
-  - **CHANGE NOTES** — Show a text box with the photo numbers to be cut and the photo numbers to be kept. The user can edit this text box to make changes to the selection. The user shold be able to copy paste this text into the chat window for the next iteration.
-- Zoom: User should be able to zoom in on each photo. When zoomed in, the photo should have a green status bar with "INCLUDED" or a red status bar with "CUT", depending on it's status. if the photo was cut by the AI, the reason for the cut should be displayed. The user should be able to toggle between "keep" (green) and "cut" (red), and should be able to move to the next or previous photo by click a navigation arrow to the left or right of the photo.
+Compare actual photos within each event for repeated experiences even across different viewpoints or lighting. Favor expression, composition, focus, light and print suitability. Prefer open eyes where appropriate, but prioritize irreplaceable moments and emotional value. Retain meaningful everyday details. Choose the strongest redundant frame, keeping a useful standalone alternative in reserve. Preserve genuine sequences. For curated selections, flag issues without silently cutting.
 
-## 4. Design — Generate and iterate on the interactive HTML proof
+### Interactive triage preview
 
-Use Google Photos with Fujifilm, 9 × 9 inch square hardcover. Choose a clean white custom design. Ideally each photo is laid out on a single page. Give the strongest photographs generous space. Avoid added text unless requested. Prefer a full-bleed family cover with faces clear of the trim, with a white bar at the bottom with the book title (default to the Year, eg: "2026"). An intentional cover repeat is fine.
+Use [the preview requirements](references/previews.md) for selection and design proofs. Resolve consequential uncertainties with the visual questionnaire, show alternatives and proposed cuts, and apply feedback by stable number before designing.
 
-- Plan for a single photo per page, with a few exceptions for collages, sequences and grids. Avoid text unless requested.
-- Group photos by event, trip or theme. Keep the strongest photos on their own pages. Groups should begin on a left page and end on a right page.
-- Plan page 1 alone on the right, then even left and odd right pairs, ending with the last even page alone. Check every facing pair for a shared theme, location or event. Keep linked sequences together. Let major trips start on a fresh spread and end on the right when practical.
-- Correct mismatches by combining frames, removing a redundant shot, restoring a worthwhile shot or moving a standalone pet photo. Pet interludes can move freely in time. Keep event-specific pets in context. Recheck all affected spreads after pagination changes.
-- Default to a large square with a **thin white border** for every single-photo interior page. Aim for about 90% page width with equal margins. Use a single portrait or landscape rectangle only when the setting or important detail would be lost in a square. Reposition the crop to protect faces, hands, feet, action, landmarks and meaningful lettering.
-- If using portrait or landscape, consider stacking with another portrait or landscape on the same page.
-- For two portraits side by side or two landscapes stacked, choose the **thin white border** version spanning about 90% of the page along the paired axis. Preserve orientation, order and a narrow white gap.
-- For a busy event such as cottage water play, consider two 2x2 grids on both pages.
-- For a sequence of three or four frames, consider a 3x1 or 4x1 grid on one page. Avoid a 2x2 grid for three frames. Avoid a 3x1 or 4x1 grid for two frames.
+## 3. Design — Generate and iterate on the interactive HTML proof
 
-Create a private, versioned HTML proof with a cover, facing pages, page numbers, stable photo numbers and a keep/cut index. Use actual low-resolution thumbnails when available and label missing images clearly. Let the user navigate spreads, inspect photos and mark proposed changes to the selection. Make those changes easy to share back by photo number.
+Use Google Photos with Fujifilm, 9 × 9 inch square hardcover, clean white custom design. Prefer a full-bleed family cover with faces clear of trim and a white bottom title bar defaulting to the year. Allow an intentional cover repeat. Omit interior text unless requested.
 
-Record each page's layout, ordered source IDs and crop notes. Apply feedback to a new version, verify the changes in the rendered proof and summarize the differences. Use the latest approved proof for production.
+1. Follow [the layout and review guide](references/layout.md). Plan feature pages and panoramas first, shape events around them, then fit supporting photos and use reserves only where helpful.
+2. Render a private interactive layout proof per [the preview requirements](references/previews.md). Perform a separate editorial review of every rendered spread using the guide before presenting it.
+3. Apply feedback to a new version. Verify changes in the rendered revision, recheck affected and neighboring spreads and summarize differences. Use the latest approved proof for production.
 
-## 5. Production — Build and verify the Fujifilm book
+## 4. Production — Build and verify the Fujifilm book
 
-Check current provider constraints against the approved design before building.
+Check current provider constraints against the approved design before building. Resolve unsupported layouts with the user before substituting them.
 
-1. When asked to prepare the final album, create or reuse a separate Google Photos album named “YEAR Photobook – Final”. Match original files against the latest selection by identity, including out-of-order spacers. Verify membership and counts before starting print design.
+1. When asked to prepare the final album, create or reuse a separate Google Photos album named “YEAR Photobook – Final”. Match originals by identity to the distinct photos placed in the approved proof, including relocated spacers and excluding unused reserves. Verify membership and counts before starting print design.
 2. When authorized to build, resume the correct draft or start from the final album via Order photos, Create new photo book, Design Your Own. Verify hardcover and size. Import originals, wait for completion, then save. Use current interface labels. Never rely on old coordinates or template numbers.
-3. Sort oldest first, hide used photos as helpful and verify each placement against the proof. Account for shifting thumbnails, cover reuse and moved pets. Add spreads as needed and check inherited templates. Save in batches and record the last verified spread for resuming.
-4. Inspect the actual frame count, orientation, margin proportions and crop on each applicable page. Check adjacent pages after changes. Compare used photos, unused originals and deliberate repeats against the latest approved selection. Flag discrepancies without silently reversing user edits. Check for blank frames, warnings, clipped subjects and page-limit violations. Verify saved results in preview. Report exact progress, outstanding issues and a verified project link when available. Leave final review and purchase to the user unless separately authorized.
+3. Sort oldest first, hide used photos as helpful and verify each placement against the proof. Account for shifting thumbnails, cover reuse and relocated spacers. Add spreads as needed and check inherited templates. Save in batches and record the last verified spread for resuming.
+4. Inspect the actual frame count, orientation, margin proportions and crop on each applicable page. Check adjacent pages after changes. Repeat the [spread and selection checks](references/layout.md) on the saved preview against the approved proof, including protected details, gutter placement and user corrections. Flag discrepancies without silently reversing user edits. Check for blank frames, warnings, clipped subjects and page-limit violations. Verify saved results in preview. Report exact progress, outstanding issues and a verified project link when available. Leave final review and purchase to the user unless separately authorized.
